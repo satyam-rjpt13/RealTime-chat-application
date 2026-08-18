@@ -3,9 +3,9 @@ import mongoose from "mongoose";
 const dbConnect = async()=>{
     try {
         await mongoose.connect(process.env.MONGODB_CONNECT),
-        console.log("DB connected Succesfully");
+        console.log("DB connected Succesfully now");
     } catch (error) {
-        console.log(console.error);
+        console.log(error.message);
     }
 }
  
